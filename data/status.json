@@ -1,1 +1,1 @@
-{"device":"polh-kill","version":"0.2.0","generated":1796312694,"uptime_ms":1272121318,"sensor":"MPU-6500","noise_floor_mg":7.872812,"threshold_mg":320,"events_since_boot":57,"snaps_total":0,"captures":250,"labelled":93,"waveforms_on_device":250,"armed":true}
+{"device":"polh-kill","version":"0.2.0","generated":1796323485,"uptime_ms":1282911616,"sensor":"MPU-6500","noise_floor_mg":2.060788,"threshold_mg":320,"events_since_boot":58,"snaps_total":0,"captures":251,"labelled":93,"waveforms_on_device":251,"armed":true}
